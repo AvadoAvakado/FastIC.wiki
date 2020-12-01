@@ -6,8 +6,8 @@ new Comparator().compareImages(new File("firstImagePath"), new File("secondImage
 Image:
 ![](https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/firstImage.jpg)
 Resized image:
-https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/resizedfirstImage.jpg
+![](https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/resizedfirstImage.jpg)
 Simplified image:
-https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.jpg
+![](https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.jpg)
 
 
