@@ -38,7 +38,7 @@ Returns:
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstExtendedImagePath"));`
 
 Returns:
-`false`
+`true`
 
 | First image(png 512x512) | Extended copy (png 512x650) |
 | --- | --- |
