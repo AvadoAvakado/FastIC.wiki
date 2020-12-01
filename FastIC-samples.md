@@ -18,7 +18,7 @@ Simplified image 10x10 (zoomed):
 <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.png" width="128">
 </details>
 
-<details><summary><h1>2) Default constructor for comparing different pictures**</h1></summary>
+<details><summary><h1>2) Default constructor for comparing different pictures</h1></summary>
 <br>
 `new Comparator().compareImages(new File("firstImagePath"), new File("secondImagePath"));`
 
@@ -37,7 +37,7 @@ Returns:
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/simplifiedfirstImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/simplifiedsecondImage.png" width="128"> |   
 </details>
-<details><summary><h1>3) Default constructor for comparing image and it's extended copy**</h1></summary>
+<details><summary><h1>3) Default constructor for comparing image and it's extended copy</h1></summary>
 <br>
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstExtendedImagePath"));`
 
@@ -56,7 +56,7 @@ Returns:
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorExtendedImage/simplifiedFirstImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorExtendedImage/simplifiedFirstImageExtended.png" width="128"> |  
 </details>
-<details><summary><h1>4) Default constructor for comparing image and it's copy with line**</h1></summary>
+<details><summary><h1>4) Default constructor for comparing image and it's copy with line</h1></summary>
 <br>
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstImageWithLinePath"));`
 
@@ -75,7 +75,7 @@ Returns:
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImageWithLine.png" width="128"> | 
 </details>
-<details><summary><h1>5) Comparator with tuned 'PercentageOfAllowableDifference' value for comparing image and it's copy with line**</h1></summary>
+<details><summary><h1>5) Comparator with tuned 'PercentageOfAllowableDifference' value for comparing image and it's copy with line</h1></summary>
 <br>
 `Comparator comp = new Comparator();`
 
@@ -102,7 +102,7 @@ if you look at the simplified pictures, you can notice that only 4 pixels differ
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImageWithLine.png" width="128"> | 
 </details>
-<details><summary><h1>6) Fully tuned comparator for comparing image and it's copy with line**</h1></summary>
+<details><summary><h1>6) Fully tuned comparator for comparing image and it's copy with line</h1></summary>
 <br>
 `Comparator comp = new Comparator(HashDetailing.HASH_DETAILING_6, 20, 4);`
 `comp.compareImages(new File("firstImagePath"), new File("firstImageWithLinePath"));`
