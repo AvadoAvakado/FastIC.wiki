@@ -72,7 +72,9 @@ Returns:
 
 # **4) Comparator with tuned 'PercentageOfAllowableDifference' value for comparing image and it's copy with line**
 `Comparator comp = new Comparator();
+
 comp.setPercentageOfAllowableDifference(4);
+
 comp.compareImages(new File("firstImagePath"), new File("firstImageWithLinePath"));`
 
 Returns:
