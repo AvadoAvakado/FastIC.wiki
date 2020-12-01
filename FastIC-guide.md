@@ -20,6 +20,11 @@ Simplified image 10x10 (zoomed):
 `new Comparator().compareImages(new File("firstImagePath"), new File("secondImagePath"));`
 
 Returns:
-`true`
+`false`
 
+First image:
+Second image:
+
+<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.jpg" width="256">
+<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/secondImage.jpg" width="256">
 
