@@ -1,6 +1,8 @@
 Here is some examples of using FastIC's Comparator with different set ups:
 
-# **1) Default contructor for comparing same pictures**
+<details>
+<summary>**1) Default contructor for comparing same pictures**</summary>
+<br>
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstImagePath"));`
 
 Returns:
@@ -15,6 +17,7 @@ Resized image 10x10 (zoomed):
 Simplified image 10x10 (zoomed):
 
 <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.png" width="128">
+</details>
 
 # **2) Default constructor for comparing different pictures**
 `new Comparator().compareImages(new File("firstImagePath"), new File("secondImagePath"));`
