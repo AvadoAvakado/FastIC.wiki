@@ -11,6 +11,6 @@ Simplified image:
 ![](https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.jpg)
 
 
-![]<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.jpg" width="48">
+<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.jpg" width="512">
 
 
