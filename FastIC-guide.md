@@ -56,7 +56,7 @@ Returns:
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstImageWithLinePath"));`
 
 Returns:
-`true`
+`false`
 
 | First image | Copy with line |
 | --- | --- |
