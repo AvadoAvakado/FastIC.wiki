@@ -69,3 +69,27 @@ Returns:
 | First image simplified 10x10(zoomed) | Copy with line simplified 10x10(zoomed) |
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImageWithLine.png" width="128"> | 
+
+# **4) Comparator with tuned 'PercentageOfAllowableDifference' value for comparing image and it's copy with line**
+`Comparator comp = new Comparator();
+comp.setPercentageOfAllowableDifference(4);
+comp.compareImages(new File("firstImagePath"), new File("firstImageWithLinePath"));`
+
+Returns:
+`true`
+
+NOTE:
+
+if you look at the simplified pictures, you can notice that only 4 pixels differ in the simplified pictures, which at a picture resolution of 10x10 is exactly 4 percent indicated during tuning
+
+| First image | Copy with line |
+| --- | --- |
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/secondImage.png" height="256"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/secondImageWithLine.png" width="256"> |   
+
+| First image resized 10x10(zoomed) | Copy with line resized 10x10(zoomed) |
+| --- | --- |
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/resizedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/resizedsecondImageWithLine.png" width="128"> |   
+
+| First image simplified 10x10(zoomed) | Copy with line simplified 10x10(zoomed) |
+| --- | --- |
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImageWithLine.png" width="128"> | 
