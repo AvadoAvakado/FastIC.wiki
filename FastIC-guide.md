@@ -25,6 +25,6 @@ Returns:
 First image:
 Second image:
 
-<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.jpg" width="256">
+<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.jpg" height="256">
 <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/secondImage.jpg" width="256">
 
