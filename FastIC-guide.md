@@ -7,14 +7,14 @@ Returns:
 `true`
 
 Image:
-![](https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/firstImage.jpg)
+![](https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/firstImage.png)
 Resized image 10x10 (zoomed):
 
-<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/resizedfirstImage.jpg" width="128">
+<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/resizedfirstImage.png" width="128">
 
 Simplified image 10x10 (zoomed):
 
-<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.jpg" width="128">
+<img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorSameImages/simplifiedfirstImage.png" width="128">
 
 # **2) Default constructor for comparing different pictures**
 `new Comparator().compareImages(new File("firstImagePath"), new File("secondImagePath"));`
