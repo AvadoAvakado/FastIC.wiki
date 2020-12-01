@@ -22,8 +22,7 @@ Simplified image 10x10 (zoomed):
 Returns:
 `false`
 
-First image:                                          
+First image:  Second image:                                        
 <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.jpg" height="256">
-Second image:
 <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/secondImage.jpg" width="256">
 
