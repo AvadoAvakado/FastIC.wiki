@@ -28,7 +28,7 @@ Returns:
 
 | First image resized 10x10(zoomed) | Second image resized 10x10(zoomed) |
 | --- | --- |
-| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.jpg" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/secondImage.jpg" width="128"> |                                          
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/resizedfirstImage.jpg" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/resizedsecondImage.jpg" width="128"> |                                          
 
 
 
