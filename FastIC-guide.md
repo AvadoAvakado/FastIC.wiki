@@ -111,6 +111,6 @@ Returns:
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/fullyTunedComparatorImageAcndCopyWithLine/resizedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/fullyTunedComparatorImageAcndCopyWithLine/resizedsecondImageWithLine.png" width="128"> |   
 
-| First image simplified 20x20(zoomed) | Copy with line simplified 10x10(zoomed) |
+| First image simplified 20x20(zoomed) | Copy with line simplified 20x20(zoomed) |
 | --- | --- |
 | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/fullyTunedComparatorImageAcndCopyWithLine/simplifiedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/fullyTunedComparatorImageAcndCopyWithLine/simplifiedsecondImageWithLine.png" width="128"> | 
