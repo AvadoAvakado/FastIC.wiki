@@ -1,7 +1,6 @@
 Here is some examples of using FastIC's Comparator with different set ups:
 
-<details>
-<summary>**1) Default contructor for comparing same pictures**</summary>
+<details><summary><h1>**1) Default contructor for comparing same pictures**</h1></summary>
 <br>
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstImagePath"));`
 
