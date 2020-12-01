@@ -24,15 +24,15 @@ Returns:
 
 | First image | Second image |
 | --- | --- |
-| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.jpg" height="256"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/secondImage.jpg" width="256"> |   
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/firstImage.png" height="256"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/secondImage.png" width="256"> |   
 
 | First image resized 10x10(zoomed) | Second image resized 10x10(zoomed) |
 | --- | --- |
-| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/resizedfirstImage.jpg" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/resizedsecondImage.jpg" width="128"> |   
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/resizedfirstImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/resizedsecondImage.png" width="128"> |   
 
 | First image simplified 10x10(zoomed) | Second image simplified 10x10(zoomed) |
 | --- | --- |
-| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/simplifiedfirstImage.jpg" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/simplifiedsecondImage.jpg" width="128"> |   
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/simplifiedfirstImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorDifferentImages/simplifiedsecondImage.png" width="128"> |   
 
 # **3) Default constructor for comparing image and it's extended copy**
 `new Comparator().compareImages(new File("firstImagePath"), new File("firstExtendedImagePath"));`
