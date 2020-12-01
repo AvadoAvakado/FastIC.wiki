@@ -50,7 +50,22 @@ Returns:
 
 | First image simplified 10x10(zoomed) | Extended copy simplified 10x10(zoomed) |
 | --- | --- |
-| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorExtendedImage/simplifiedFirstImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorExtendedImage/simplifiedFirstImageExtended.png" width="128"> |                                          
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorExtendedImage/simplifiedFirstImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorExtendedImage/simplifiedFirstImageExtended.png" width="128"> |  
 
+# **4) Default constructor for comparing image and it's copy with line**
+`new Comparator().compareImages(new File("firstImagePath"), new File("firstImageWithLinePath"));`
 
+Returns:
+`true`
 
+| First image | Copy with line |
+| --- | --- |
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/secondImage.png" height="256"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/secondImageWithLine.png" width="256"> |   
+
+| First image resized 10x10(zoomed) | Copy with line resized 10x10(zoomed) |
+| --- | --- |
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/resizedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/resizedsecondImageWithLine.png" width="128"> |   
+
+| First image simplified 10x10(zoomed) | Copy with line simplified 10x10(zoomed) |
+| --- | --- |
+| <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImage.png" height="128"> | <img src="https://github.com/AvadoAvakado/WikiImages/blob/master/FastIC/defaultConstructorImageAndCopyWithLine/simplifiedsecondImageWithLine.png" width="128"> | 
